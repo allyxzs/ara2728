@@ -1,0 +1,32 @@
+# Dependencies (none required at runtime; kept for local tooling)
+node_modules/
+
+# Logs and test output
+*.log
+npm-debug.log*
+coverage/
+.nyc_output/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build and temporary artifacts
+dist/
+build/
+.cache/
+tmp/
+*.tmp
